@@ -1,6 +1,4 @@
 # IP-SNIFFER
-Here’s a description you can use for your project:
-
 
 
 ## IP Sniffer (Rust TCP Port Scanner)
@@ -45,4 +43,3 @@ The program prints a dot (.) for each open port found and then lists all open po
 
 ---
 
-You can add this to your README or project documentation!
